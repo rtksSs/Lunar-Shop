@@ -5,7 +5,7 @@
 ## Рабочий прототип и исходники
 
 - [Скачать HTML с ассетами](https://github.com/rtksSs/Lunar-Shop/archive/ebe77e5647bb63c250736bb0513878c70ebade30.zip). Распакуйте архив и откройте `handoff/lunar-shop/prototype.html` в браузере.
-- [Unity-репозиторий](https://github.com/V4MIR/Lunar-Shop) содержит сцену и C#-код. [PR с материалами передачи](https://github.com/V4MIR/Lunar-Shop/pull/1) содержит описание переноса.
+- [Unity-репозиторий](https://github.com/V4MIR/Lunar-Shop) содержит сцену и C#-код. [Пакет передачи](https://github.com/V4MIR/Lunar-Shop/tree/3e86e215d06d432110de577d882ece20433b6ee2/handoff/lunar-shop) содержит прототип и описание переноса.
 - [Геймдизайн и баланс](../handoff/lunar-shop/GAME-DESIGN.md) и [карта спрайтов](../handoff/lunar-shop/ASSETS.md).
 - [План задач](PLAN.md) с ответственными ролями, сроками и критериями готовности.
 
